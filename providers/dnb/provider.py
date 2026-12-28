@@ -20,8 +20,7 @@ from lxml import etree
 from cps import logger, constants
 from cps.services.Metadata import MetaRecord, MetaSourceInfo, Metadata
 
-from cps import isoLanguages
-from flask_babel import get_locale
+from cps.services.bookshop_metadata import language_names
 
 log = logger.create()
 
@@ -87,7 +86,7 @@ class DNB(Metadata):
                     log.info("Parsing DNB records")
 
                     for record in results:
-                        book_data = self._parse_marc21_record(record)
+                        book_data = self._parse_marc21_record(record, locale)
                         if book_data:
                             meta_record = self._create_meta_record(book_data, generic_cover)
                             if meta_record:
@@ -176,7 +175,7 @@ class DNB(Metadata):
             log.error(f'DNB query error: {e}')
             return []  # Return empty list, not None
 
-    def _parse_marc21_record(self, record):
+    def _parse_marc21_record(self, record, locale):
         """Parse MARC21 XML record into book data"""
         ns = {'marc21': 'http://www.loc.gov/MARC21/slim'}
 
@@ -235,7 +234,7 @@ class DNB(Metadata):
         self._extract_subjects(record, book, ns)
 
         # Extract languages from field 041
-        self._extract_languages(record, book, ns)
+        self._extract_languages(record, book, ns, locale)
 
         # Extract comments from field 856
         self._extract_comments(record, book, ns)
@@ -383,24 +382,11 @@ class DNB(Metadata):
             # lang_code = self._iso639_2b_as_iso639_3(i.text.strip())
             # book['languages'].append(lang_code)
 
-    def _extract_languages(self, record, book, ns):
+    def _extract_languages(self, record, book, ns, locale):
         """Extract languages from MARC21 field 041"""
-        raw_languages = []
-        for i in record.xpath("./marc21:datafield[@tag='041']/marc21:subfield[@code='a']", namespaces=ns):
-            lang_code = i.text.strip()
-            # Convert 'ger' to 'deu' for consistency
-            if lang_code == 'ger':
-                lang_code = 'deu'
-
-            # Convert ISO code to English language name
-            language_name = isoLanguages.get_language_name(get_locale(), lang_code)
-            if language_name != "Unknown":
-                raw_languages.append(language_name)
-                #log.info(f"Converted {lang_code} to {language_name}")
-            else:
-                log.warning(f"Unknown language code from DNB: {lang_code}")
-
-        book['languages'] = raw_languages
+        codes = record.xpath("./marc21:datafield[@tag='041']/marc21:subfield[@code='a']/text()", namespaces=ns)
+        # Automatic fetching runs outside a request, so use the locale CWA passes in
+        book['languages'] = language_names(codes, locale)
 
     def _extract_comments(self, record, book, ns):
         """Extract comments from MARC21 field 856"""

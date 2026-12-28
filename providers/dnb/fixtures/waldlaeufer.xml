@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/"><version>1.1</version><numberOfRecords>1</numberOfRecords><records><record><recordSchema>MARC21-xml</recordSchema><recordPacking>xml</recordPacking><recordData><record xmlns="http://www.loc.gov/MARC21/slim" type="Bibliographic">
+    <leader>00000nam a2200000 c 4500</leader>
+    <controlfield tag="001">947009248</controlfield>
+    <datafield tag="020" ind1=" " ind2=" ">
+      <subfield code="a">9783596800148</subfield>
+      <subfield code="9">978-3-596-80014-8</subfield>
+    </datafield>
+    <datafield tag="041" ind1=" " ind2=" ">
+      <subfield code="a">ger</subfield>
+    </datafield>
+    <datafield tag="100" ind1="1" ind2=" ">
+      <subfield code="a">Pestum, Jo</subfield>
+      <subfield code="4">aut</subfield>
+    </datafield>
+    <datafield tag="245" ind1="1" ind2="0">
+      <subfield code="a">&#152;Die&#156; Waldläufer</subfield>
+      <subfield code="c">Jo Pestum</subfield>
+    </datafield>
+    <datafield tag="264" ind1=" " ind2="1">
+      <subfield code="a">Frankfurt am Main</subfield>
+      <subfield code="b">Fischer-Taschenbuch-Verl.</subfield>
+      <subfield code="c">1996</subfield>
+    </datafield>
+</record></recordData><recordPosition>1</recordPosition></record></records></searchRetrieveResponse>

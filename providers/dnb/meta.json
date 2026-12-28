@@ -11,7 +11,7 @@
   ],
   "author": "Calibre-Web Automated contributors",
   "homepage": "https://www.dnb.de",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "api_version": 1,
   "min_cwa": "5.0.0"
 }
