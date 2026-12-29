@@ -1,0 +1,17 @@
+{
+  "name": "Simania",
+  "description": "Simania, the Israeli online book catalog at simania.co.il: titles, authors, publishers, publication years, ISBNs, descriptions, genre tags, series, languages and covers",
+  "languages": [
+    "he"
+  ],
+  "regions": [
+    "IL"
+  ],
+  "author": "raphaelbahat",
+  "homepage": "https://simania.co.il",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_cwa": "5.0.0",
+  "broken": false,
+  "broken_reason": ""
+}
