@@ -1,0 +1,17 @@
+{
+  "name": "Evrit",
+  "description": "Israeli e-book store e-vrit.co.il: titles, authors, descriptions, covers, publishers, publication dates, ratings, tags and series",
+  "languages": [
+    "he"
+  ],
+  "regions": [
+    "IL"
+  ],
+  "author": "raphaelbahat",
+  "homepage": "https://www.e-vrit.co.il",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_cwa": "5.0.0",
+  "broken": false,
+  "broken_reason": ""
+}
