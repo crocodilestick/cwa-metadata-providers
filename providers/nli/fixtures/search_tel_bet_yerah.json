@@ -1,0 +1,333 @@
+{
+  "info": {
+    "totalResultsLocal": 2,
+    "totalResultsPC": -1,
+    "total": 2,
+    "first": 1,
+    "last": 2
+  },
+  "docs": [
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99449002308422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "The Tel Bet Yerah excavations, 1994-1995 "
+          ],
+          "format": [
+            "viii, 194 p., [1] folded leaf of plates : ill., plans ; 27 cm."
+          ],
+          "identifier": [
+            "$$CISBN$$V9654061864;$$CISBN$$V9654065665;$$CISBN$$V9789654061865;$$CISBN$$V9789654065665;$$COCLC$$V71005031"
+          ],
+          "creationdate": [
+            "2006"
+          ],
+          "creator": [
+            "Getzov, Nimrod$$QGetzov, Nimrod"
+          ],
+          "publisher": [
+            "Jerusalem : Israel Antiquities Authority"
+          ],
+          "mms": [
+            "99449002308422"
+          ],
+          "contributor": [
+            "Bankirer, Rina Y.$$QBankirer, Rina Y.",
+            "Israel Antiquities Authority$$QIsrael Antiquities Authority"
+          ],
+          "series": [
+            "IAA reports ; no. 28$$QIAA reports ",
+            "IAA reports no. 28.$$QIAA reports"
+          ],
+          "place": [
+            "Jerusalem :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 32"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "113800660"
+          ],
+          "subject": [
+            "Excavations (Archaeology) -- Israel",
+            "Bet Yerah, Tel (Israel) -- Antiquities",
+            "Eretz Israel -- Antiquities"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99449002308422"
+          ],
+          "recordid": [
+            "alma99449002308422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99449002308422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.55329317"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "987007504530505171"
+          ],
+          "originatingSystemIDSubject": [
+            "987007560757705171",
+            "987007469999205171"
+          ],
+          "originatingSystemIDContributor": [
+            "987007562169605171",
+            "987007258112005171",
+            "987007262995805171"
+          ],
+          "aulast": [
+            "Getzov"
+          ],
+          "aufirst": [
+            "Nimrod"
+          ],
+          "auinit": [
+            "N"
+          ],
+          "au": [
+            "Getzov, Nimrod"
+          ],
+          "addau": [
+            "Bankirer, Rina Y.",
+            "Israel Antiquities Authority"
+          ],
+          "creatorfull": [
+            "$$NGetzov, Nimrod$$LGetzov$$FNimrod$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$NBankirer, Rina Y.$$LBankirer$$FRina Y.$$Rcontributor"
+          ],
+          "date": [
+            "2006"
+          ],
+          "isbn": [
+            "9654061864",
+            "9654065665",
+            "9789654061865",
+            "9789654065665"
+          ],
+          "notes": [
+            "Bibliography: p. [177]-182."
+          ],
+          "cop": [
+            "Jerusalem"
+          ],
+          "pub": [
+            "Israel Antiquities Authority"
+          ],
+          "oclcid": [
+            "(ocolc)71005031"
+          ],
+          "seriestitle": [
+            "IAA reports ; no. 28"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "The Tel Bet Yerah excavations, 1994-1995"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Tel Bet Yerah excavations, 1994-1995 /"
+          ],
+          "author": [
+            "Getzov, Nimrod"
+          ],
+          "creationdate": [
+            "2006"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99478136708422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "The tel Bet Yerah excavations, 1994-1995 "
+          ],
+          "format": [
+            "194 p. : illus, diagrs, plans (1 fold.) pls, tables ; 27 cm"
+          ],
+          "creationdate": [
+            "2006"
+          ],
+          "creator": [
+            "גצוב, נמרוד$$Qגצוב, נמרוד"
+          ],
+          "publisher": [
+            "Jerusalem : Israel Antiquities Authority"
+          ],
+          "mms": [
+            "99478136708422"
+          ],
+          "series": [
+            "IAA reports ; 028$$QIAA reports "
+          ],
+          "place": [
+            "Jerusalem :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 1"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "164998990"
+          ],
+          "subject": [
+            "Beth Yerah (Eretz-Israel)"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99478136708422"
+          ],
+          "recordid": [
+            "alma99478136708422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99478136708422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.55328834"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "987007504530505171"
+          ],
+          "aulast": [
+            "גצוב"
+          ],
+          "aufirst": [
+            "נמרוד"
+          ],
+          "auinit": [
+            "נ"
+          ],
+          "au": [
+            "גצוב, נמרוד"
+          ],
+          "creatorfull": [
+            "$$Nגצוב, נמרוד$$Lגצוב$$Fנמרוד$$Rauthor"
+          ],
+          "date": [
+            "2006"
+          ],
+          "notes": [
+            "Bibliographies"
+          ],
+          "cop": [
+            "Jerusalem"
+          ],
+          "pub": [
+            "Israel Antiquities Authority"
+          ],
+          "oclcid": [
+            "(uli-c)164998990"
+          ],
+          "seriestitle": [
+            "IAA reports ; 028"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "The tel Bet Yerah excavations, 1994-1995"
+          ]
+        },
+        "sort": {
+          "title": [
+            "tel Bet Yerah excavations, 1994-1995 /"
+          ],
+          "author": [
+            "גצוב, נמרוד"
+          ],
+          "creationdate": [
+            "2006"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    }
+  ]
+}

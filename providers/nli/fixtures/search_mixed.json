@@ -1,0 +1,1466 @@
+{
+  "info": {
+    "totalResultsLocal": 367028,
+    "totalResultsPC": -1,
+    "total": 367028,
+    "first": 1,
+    "last": 50
+  },
+  "docs": [
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99531508908422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "Jerusalem "
+          ],
+          "format": [
+            "227 pages : illustrations, music ; 20 x 28 cm."
+          ],
+          "creationdate": [
+            "1976"
+          ],
+          "lds29": [
+            "\"Jerusalem : a series of slides\": 23 p. in pocket.",
+            "Abridged edition of kit also published. (2= 95 B 4964)."
+          ],
+          "publisher": [
+            "Jerusalem : Jerusalem Division for the Diaspora of the Jerusalem Municipality and the International Cultural Center for Youth"
+          ],
+          "description": [
+            "\"This study kit prepared by the Jerusalem Municipality and the International Cultural Center for Youth in Jerusalem for schools and educational institutions in other countries ... attempt to gather existing materials .. into one methodically arranged kit\". -- preliminaries."
+          ],
+          "mms": [
+            "99531508908422"
+          ],
+          "contributor": [
+            "Malkov, Tsipi$$QMalkov, Tsipi",
+            "Jerusalem (Israel). ha-Yeḥidah \"Yerushalayim ṿeha-tefutsot\".$$QJerusalem (Israel). ha-Yeḥidah \"Yerushalayim ṿeha-tefutsot\".",
+            "Merkaz tarbut ha-ʻamim la-noʻar (Jerusalem)$$QMerkaz tarbut ha-ʻamim la-noʻar (Jerusalem)"
+          ],
+          "contents": [
+            "also Includes: a slide booklet. -- erev yerushalayim programming guide.--78 slides(missing)-- 17 song slides(missing)-- voice cassette (missing)-- jerusalem map(missing)."
+          ],
+          "genre": [
+            "Maps"
+          ],
+          "place": [
+            "Jerusalem :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 3"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "149903360"
+          ],
+          "subject": [
+            "Jerusalem (Israel) Maps -- History$$QJerusalem (Israel) Maps -- History -- Maps"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99531508908422"
+          ],
+          "recordid": [
+            "alma99531508908422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99531508908422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.36135247"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDSubject": [
+            "987007497597605171"
+          ],
+          "originatingSystemIDContributor": [
+            "987007265200605171",
+            "987007311800805171",
+            "987007311801105171"
+          ],
+          "aulast": [
+            "Malkov"
+          ],
+          "aufirst": [
+            "Tsipi"
+          ],
+          "auinit": [
+            "T"
+          ],
+          "addau": [
+            "Malkov, Tsipi",
+            "Jerusalem (Israel). ha-Yeḥidah \"Yerushalayim ṿeha-tefutsot\".",
+            "Merkaz tarbut ha-ʻamim la-noʻar (Jerusalem)"
+          ],
+          "contributorfull": [
+            "$$NMalkov, Tsipi$$LMalkov$$FTsipi$$Rcontributor"
+          ],
+          "date": [
+            "1976"
+          ],
+          "abstract": [
+            "\"This study kit prepared by the Jerusalem Municipality and the International Cultural Center for Youth in Jerusalem for schools and educational institutions in other countries ... attempt to gather existing materials .. into one methodically arranged kit\". -- preliminaries."
+          ],
+          "cop": [
+            "Jerusalem"
+          ],
+          "pub": [
+            "Jerusalem Division for the Diaspora of the Jerusalem Municipality and the International Cultural Center for Youth"
+          ],
+          "oclcid": [
+            "(uli-c)149903360"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Jerusalem"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Jerusalem /"
+          ],
+          "author": [
+            "Malkov, Tsipi"
+          ],
+          "creationdate": [
+            "1976"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99269898908422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "Jerusalem."
+          ],
+          "format": [
+            "[40] pages : photographs (color) ; 28 cm."
+          ],
+          "identifier": [
+            "$$COCLC$$V609541312"
+          ],
+          "creationdate": [
+            "1992"
+          ],
+          "publisher": [
+            "Jerusalem : Israel Information Center"
+          ],
+          "description": [
+            "Describes Jerusalem as Israel's capital, it's history, religious significance, architecture and modern day life."
+          ],
+          "mms": [
+            "99269898908422"
+          ],
+          "contributor": [
+            "Israel. Merkaz ha-hasbarah, issuing body$$QIsrael. Merkaz ha-hasbarah"
+          ],
+          "contents": [
+            "Jerusalem the capital of Israel -- Jerusalem through the centuries -- Jerusalem the holy city -- Archeology in Jerusalem -- Jerusalem within the walls -- Architecture in Jerusalem -- Living Jerusalem"
+          ],
+          "place": [
+            "Jerusalem :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 1"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "149903430"
+          ],
+          "subject": [
+            "Diplomacy -- Israel",
+            "Jerusalem (Israel) -- Description and travel",
+            "Jerusalem (Israel) -- History"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99269898908422"
+          ],
+          "recordid": [
+            "alma99269898908422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99269898908422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.3613198"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDSubject": [
+            "987007539106505171",
+            "987007531583805171"
+          ],
+          "originatingSystemIDContributor": [
+            "987007299159105171"
+          ],
+          "addau": [
+            "Israel. Merkaz ha-hasbarah, issuing body"
+          ],
+          "date": [
+            "1992"
+          ],
+          "abstract": [
+            "Describes Jerusalem as Israel's capital, it's history, religious significance, architecture and modern day life."
+          ],
+          "cop": [
+            "Jerusalem"
+          ],
+          "pub": [
+            "Israel Information Center"
+          ],
+          "oclcid": [
+            "(ocolc)609541312"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Jerusalem."
+          ]
+        },
+        "sort": {
+          "title": [
+            "Jerusalem."
+          ],
+          "author": [
+            "Israel. Merkaz ha-hasbarah, issuing body"
+          ],
+          "creationdate": [
+            "1992"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99142091908422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "ger"
+          ],
+          "title": [
+            "Jerusalem."
+          ],
+          "format": [
+            "[40] pages : photos (col.) ; 28 cm."
+          ],
+          "identifier": [
+            "$$COCLC$$V609541312"
+          ],
+          "creationdate": [
+            "1990"
+          ],
+          "publisher": [
+            "Jerusalem : Israelisches Informationszentrum"
+          ],
+          "description": [
+            "Describes Jerusalem as Israel's capital, it's history, religious significance, architecture and modern day life."
+          ],
+          "mms": [
+            "99142091908422"
+          ],
+          "contributor": [
+            "Israel. Merkaz ha-hasbarah, issuing body$$QIsrael. Merkaz ha-hasbarah"
+          ],
+          "contents": [
+            "Jerusalem Die Hauptstadt Israels -- Jerusalem Durch die Jahrhunderte -- Jerusalem Die Heilige Stadt -- Archäologie in Jerusalem -- Jerusalem Innerhalb der Mauern -- Architektur in Jerusalem -- Lebendes Jerusalem"
+          ],
+          "place": [
+            "Jerusalem :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 3"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "149903410"
+          ],
+          "subject": [
+            "Arab-Israeli conflict -- Mass media and the conflict",
+            "Propaganda -- Israel -- History",
+            "Jerusalem (Israel) -- Description and travel",
+            "Jerusalem (Israel) -- History"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99142091908422"
+          ],
+          "recordid": [
+            "alma99142091908422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99142091908422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.36130792"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDSubject": [
+            "987007539106505171",
+            "987007531583805171"
+          ],
+          "originatingSystemIDContributor": [
+            "987007299159105171"
+          ],
+          "addau": [
+            "Israel. Merkaz ha-hasbarah, issuing body"
+          ],
+          "date": [
+            "1990"
+          ],
+          "abstract": [
+            "Describes Jerusalem as Israel's capital, it's history, religious significance, architecture and modern day life."
+          ],
+          "cop": [
+            "Jerusalem"
+          ],
+          "pub": [
+            "Israelisches Informationszentrum"
+          ],
+          "oclcid": [
+            "(ocolc)609541312"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Jerusalem."
+          ]
+        },
+        "sort": {
+          "title": [
+            "Jerusalem."
+          ],
+          "author": [
+            "Israel. Merkaz ha-hasbarah, issuing body"
+          ],
+          "creationdate": [
+            "1990"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99444663408422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "images"
+          ],
+          "language": [
+            "eng;heb"
+          ],
+          "title": [
+            "Jerusalem"
+          ],
+          "format": [
+            "16 posters : color ; (68 cm)."
+          ],
+          "creationdate": [
+            "date of publication not identified"
+          ],
+          "lds29": [
+            "Titles of posters in English and Hebrew"
+          ],
+          "publisher": [
+            "Jerusalem : Jewish National Fund"
+          ],
+          "description": [
+            "A booklet summarizing the story of Jerusalem throughout the ages referring to dates appearing on the poster \"Jerusalem capital of Israel 3000th anniversary\" as well as other important landmarks. the material is, in essence, designed",
+            "For teachers, but can be read and Discrussed in the classroom as well as used as resource material by children. also includes a description of the sites that appear in the poster and methodological comments for the teacher."
+          ],
+          "mms": [
+            "99444663408422"
+          ],
+          "contributor": [
+            "Jewish National Fund$$QJewish National Fund"
+          ],
+          "addtitle": [
+            "Culture and art",
+            "Environmental art",
+            "Holy city to three religions",
+            "Industry in Jerusalem",
+            "Institutions and symbols in Jerusalem",
+            "Institutions for science and education",
+            "Jerusalem and its surrounding forests",
+            "Jerusalem in JNF stamps",
+            "Jerusalem's neighborhoods",
+            "Jerusalem, capital of Israel",
+            "Jnf's contribution to Jerusalem",
+            "Museums in Jerusalem",
+            "Revealing the past",
+            "Seek the peace of Jerusalem",
+            "Spiritual Center of the Jewish people",
+            "We stand at your gates, Jerusalem"
+          ],
+          "contents": [
+            "Contents: 1. Jerusalem, capital of Israel; 2. revealing the past; 3. industry in Jerusalem; 4. seek the peace of Jerusalem; 5. Jerusalem's neighborhoods; 6. JNF's contribution to Jerusalem;",
+            "7. Holy city to three religions; 8. environmental art; 9. institutions and symbols in Jerusalem; 10. we stand at your gates, Jerusalem; 11. institutions for science and education; 12. museums in Jerusalem;",
+            "13. spiritual Center of the Jewish people; 14. culture and art; 15. Jerusalem in JNF stamps; 16. Jerusalem and its surrounding forests."
+          ],
+          "genre": [
+            "Posters"
+          ],
+          "place": [
+            "Jerusalem :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 1"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "182728600"
+          ],
+          "subject": [
+            "Posters",
+            "Jerusalem (Israel) Posters$$QJerusalem (Israel) Posters -- Posters"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99444663408422"
+          ],
+          "recordid": [
+            "alma99444663408422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99444663408422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.36124516"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDSubject": [
+            "987007472548905171"
+          ],
+          "originatingSystemIDContributor": [
+            "987007266721105171"
+          ],
+          "addau": [
+            "Jewish National Fund"
+          ],
+          "addtitle": [
+            "Culture and art",
+            "Environmental art",
+            "Holy city to three religions",
+            "Industry in Jerusalem",
+            "Institutions and symbols in Jerusalem",
+            "Institutions for science and education",
+            "Jerusalem and its surrounding forests",
+            "Jerusalem in JNF stamps",
+            "Jerusalem's neighborhoods",
+            "Jerusalem, capital of Israel",
+            "Jnf's contribution to Jerusalem",
+            "Museums in Jerusalem",
+            "Revealing the past",
+            "Seek the peace of Jerusalem",
+            "Spiritual Center of the Jewish people",
+            "We stand at your gates, Jerusalem"
+          ],
+          "date": [
+            "date of publication not identified"
+          ],
+          "abstract": [
+            "A booklet summarizing the story of Jerusalem throughout the ages referring to dates appearing on the poster \"Jerusalem capital of Israel 3000th anniversary\" as well as other important landmarks. the material is, in essence, designed",
+            "For teachers, but can be read and Discrussed in the classroom as well as used as resource material by children. also includes a description of the sites that appear in the poster and methodological comments for the teacher."
+          ],
+          "cop": [
+            "Jerusalem"
+          ],
+          "pub": [
+            "Jewish National Fund"
+          ],
+          "oclcid": [
+            "(uli-c)182728600"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "unknown"
+          ],
+          "ristype": [
+            "GEN"
+          ],
+          "btitle": [
+            "Jerusalem"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Jerusalem"
+          ],
+          "author": [
+            "Jewish National Fund"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99648494308422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "videos"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "Jerusalem"
+          ],
+          "format": [
+            "1 videocassette (30 min.) : sound, color ; 1/2 in."
+          ],
+          "identifier": [
+            "$$CPUBNUM$$V232 -"
+          ],
+          "creationdate": [
+            "1990"
+          ],
+          "publisher": [
+            "Teaneck, NJ : Ergo Media, Inc"
+          ],
+          "description": [
+            "A history of Jerusalem using animation, photographs, and documentary footage."
+          ],
+          "mms": [
+            "99648494308422"
+          ],
+          "contributor": [
+            "Wurtzel, Sara$$QWurtzel, Sara",
+            "Wurtzel, Yehuda$$QWurtzel, Yehuda",
+            "American Friends of Ateret Kohanim$$QAmerican Friends of Ateret Kohanim"
+          ],
+          "addtitle": [
+            "Title on label: Jerusalem, soul of a people"
+          ],
+          "place": [
+            "Teaneck, NJ :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 1"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "182728620"
+          ],
+          "subject": [
+            "Jerusalem (Israel) -- Description and travel",
+            "Jerusalem (Israel) -- History"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99648494308422"
+          ],
+          "recordid": [
+            "alma99648494308422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99648494308422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.30967566"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDSubject": [
+            "987007539106505171",
+            "987007531583805171"
+          ],
+          "originatingSystemIDContributor": [
+            "987007269937805171",
+            "987007269937505171",
+            "987007257761505171"
+          ],
+          "aulast": [
+            "Wurtzel"
+          ],
+          "aufirst": [
+            "Sara",
+            "Yehuda"
+          ],
+          "auinit": [
+            "S",
+            "Y"
+          ],
+          "addau": [
+            "Wurtzel, Sara",
+            "Wurtzel, Yehuda",
+            "American Friends of Ateret Kohanim"
+          ],
+          "contributorfull": [
+            "$$NWurtzel, Sara$$LWurtzel$$FSara$$Rcontributor",
+            "$$NWurtzel, Yehuda$$Rcontributor"
+          ],
+          "addtitle": [
+            "Jerusalem, soul of a people"
+          ],
+          "date": [
+            "1990"
+          ],
+          "abstract": [
+            "A history of Jerusalem using animation, photographs, and documentary footage."
+          ],
+          "cop": [
+            "Teaneck, NJ"
+          ],
+          "pub": [
+            "Ergo Media, Inc"
+          ],
+          "oclcid": [
+            "(uli-c)182728620"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "video"
+          ],
+          "ristype": [
+            "VIDEO"
+          ],
+          "btitle": [
+            "Jerusalem"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Jerusalem"
+          ],
+          "author": [
+            "Wurtzel, Sara"
+          ],
+          "creationdate": [
+            "1990"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99343017908422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "Jerusalem "
+          ],
+          "format": [
+            "223 pages : illustrations, maps ; 23 cm."
+          ],
+          "identifier": [
+            "$$COCLC$$V1225564"
+          ],
+          "creationdate": [
+            "1958"
+          ],
+          "lds29": [
+            "Translation of: Jerusalem israelite, chretienne, musulmane."
+          ],
+          "creator": [
+            "Join-Lambert, Michel$$QJoin-Lambert, Michel"
+          ],
+          "publisher": [
+            "London : Elek Books ; New York : Putnam"
+          ],
+          "description": [
+            "Historical travelogue through the Holy City."
+          ],
+          "mms": [
+            "99343017908422"
+          ],
+          "series": [
+            "Ancient cities and temples$$QAncient cities and temples",
+            "Ancient cities and temples.$$QAncient cities and temples."
+          ],
+          "contents": [
+            "The Site -- Hebrew Jerusalem -- Origins -- The City of Kings and Prophets -- The Fortress of the Law -- The 'End of Days' -- Christian Jerusalem -- Colonia Aelia Capitolins -- The Century of Constantine and Helena -- The Gifts of Eudocia and Justinian -- The Catastrophe of 614 -- Moslem Jeusalem -- The Conquest -- The Traditions of Islam -- The Humiliation of the Christians -- The Latin Kingdom of Jerusalem"
+          ],
+          "unititle": [
+            "Jerusalem israelite, chretienne, musulmane. English"
+          ],
+          "includes": [
+            "Join-Lambert, Michel Jerusalem israelite, chretienne, musulmane. English$$QJoin-Lambert, Michel Jerusalem israelite, chretienne, musulmane. English"
+          ],
+          "place": [
+            "London : New York :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 10"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "119642180"
+          ],
+          "subject": [
+            "Jerusalem (Israel) -- Church history -- 20th century",
+            "Jerusalem (Israel) -- History",
+            "Rovaʻ ha-Muslemi (Jerusalem, Israel)",
+            "Rovaʻ ha-Yehudi (Jerusalem, Israel)"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99343017908422"
+          ],
+          "recordid": [
+            "alma99343017908422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99343017908422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.3096572"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "987007451343305171"
+          ],
+          "originatingSystemIDSubject": [
+            "987007542747805171",
+            "987007535600305171",
+            "987007531583805171",
+            "987007485840605171"
+          ],
+          "aulast": [
+            "Join-Lambert"
+          ],
+          "aufirst": [
+            "Michel"
+          ],
+          "auinit": [
+            "M"
+          ],
+          "au": [
+            "Join-Lambert, Michel"
+          ],
+          "creatorfull": [
+            "$$NJoin-Lambert, Michel$$LJoin-Lambert$$FMichel$$Rauthor"
+          ],
+          "date": [
+            "1958"
+          ],
+          "notes": [
+            "Includes bibliographical references (p. 222)."
+          ],
+          "abstract": [
+            "Historical travelogue through the Holy City."
+          ],
+          "cop": [
+            "London"
+          ],
+          "pub": [
+            "Elek Books"
+          ],
+          "oclcid": [
+            "(ocolc)1225564"
+          ],
+          "seriestitle": [
+            "Ancient cities and temples"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Jerusalem"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Jerusalem /"
+          ],
+          "author": [
+            "Join-Lambert, Michel"
+          ],
+          "creationdate": [
+            "1958"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99357667308422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "Jerusalem "
+          ],
+          "format": [
+            "volumes : illustrations ; 22 x 29 cm."
+          ],
+          "identifier": [
+            "$$COCLC$$V609483869"
+          ],
+          "creationdate": [
+            "1984"
+          ],
+          "creator": [
+            "Yahav, Shimon$$QYahav, Shimon"
+          ],
+          "publisher": [
+            "Jerusalem : Hebrew University of Jerusalem the Samuel Mendel Melton Centre for Jewish Education in the Diaspora"
+          ],
+          "mms": [
+            "99357667308422"
+          ],
+          "contributor": [
+            "Hebrew University of Jerusalem. Seymour Fox School of Education. Melton Centre for Jewish Education$$QHebrew University of Jerusalem. Seymour Fox School of Education. Melton Centre for Jewish Education",
+            "Zionist Organization. Department for Education and Culture in the Diaspora.$$QZionist Organization. Department for Education and Culture in the Diaspora."
+          ],
+          "edition": [
+            "Experimental edition."
+          ],
+          "series": [
+            "Teaching Israel$$QTeaching Israel",
+            "Teaching Israel.$$QTeaching Israel."
+          ],
+          "contents": [
+            "Part 1. Life in Jerusalem."
+          ],
+          "place": [
+            "Jerusalem :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 1"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "141499400"
+          ],
+          "subject": [
+            "Jerusalem (Israel) -- Buildings, structures, etc",
+            "Jerusalem (Israel) -- History",
+            "Jerusalem (Israel) -- Study and teaching"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99357667308422"
+          ],
+          "recordid": [
+            "alma99357667308422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99357667308422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.30964684"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "987007310019905171"
+          ],
+          "originatingSystemIDSubject": [
+            "987007566873705171",
+            "987007531583805171",
+            "987007478371105171"
+          ],
+          "originatingSystemIDContributor": [
+            "987007298137805171",
+            "987007562169605171",
+            "987007257161105171"
+          ],
+          "aulast": [
+            "Yahav"
+          ],
+          "aufirst": [
+            "Shimon"
+          ],
+          "auinit": [
+            "S"
+          ],
+          "au": [
+            "Yahav, Shimon"
+          ],
+          "addau": [
+            "Hebrew University of Jerusalem. Seymour Fox School of Education. Melton Centre for Jewish Education",
+            "Zionist Organization. Department for Education and Culture in the Diaspora."
+          ],
+          "creatorfull": [
+            "$$NYahav, Shimon$$LYahav$$FShimon$$Rauthor"
+          ],
+          "date": [
+            "1984"
+          ],
+          "cop": [
+            "Jerusalem"
+          ],
+          "pub": [
+            "Hebrew University of Jerusalem the Samuel Mendel Melton Centre for Jewish Education in the Diaspora"
+          ],
+          "oclcid": [
+            "(ocolc)609483869"
+          ],
+          "edition": [
+            "Experimental edition."
+          ],
+          "seriestitle": [
+            "Teaching Israel"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Jerusalem"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Jerusalem /"
+          ],
+          "author": [
+            "Yahav, Shimon"
+          ],
+          "creationdate": [
+            "1984"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99319674808422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "maps"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "Jerusalem"
+          ],
+          "format": [
+            "1 map : col ; 47 X 32 cm."
+          ],
+          "creationdate": [
+            "1969?"
+          ],
+          "lds29": [
+            "Includes indication regarding location of Discount Bank branches.",
+            "On verso: explanatory text"
+          ],
+          "creator": [
+            "Karṭa (Firm)$$QKarṭa (Firm)"
+          ],
+          "publisher": [
+            "Jerusalem : Israel. ha-Hevra Ha-Memshaltit Letayyarrut"
+          ],
+          "mms": [
+            "99319674808422"
+          ],
+          "addtitle": [
+            "Cover title: A Map of Jerusalem",
+            "ירושלים"
+          ],
+          "genre": [
+            "Maps"
+          ],
+          "place": [
+            "Jerusalem :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 1"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "174465050"
+          ],
+          "subject": [
+            "Banḳ disḳonṭ le-Yiśraʼel",
+            "Neighborhoods -- Israel -- Jerusalem",
+            "Jerusalem (Israel) Maps$$QJerusalem (Israel) Maps -- Maps",
+            "Jerusalem (Israel) -- History"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99319674808422"
+          ],
+          "recordid": [
+            "alma99319674808422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99319674808422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.30960613"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "987007259562605171"
+          ],
+          "originatingSystemIDSubject": [
+            "987007258109805171",
+            "987007531583805171",
+            "987007566873405171"
+          ],
+          "aucorp": [
+            "Karṭa (Firm)"
+          ],
+          "addtitle": [
+            "A Map of Jerusalem",
+            "ירושלים"
+          ],
+          "date": [
+            "1969",
+            "1969?"
+          ],
+          "cop": [
+            "Jerusalem"
+          ],
+          "pub": [
+            "Israel. ha-Hevra Ha-Memshaltit Letayyarrut"
+          ],
+          "oclcid": [
+            "(uli-c)174465050"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "unknown"
+          ],
+          "ristype": [
+            "MAP"
+          ],
+          "btitle": [
+            "Jerusalem"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Jerusalem"
+          ],
+          "author": [
+            "Karṭa (Firm)"
+          ],
+          "creationdate": [
+            "1969"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99342939208422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "Jerusalem."
+          ],
+          "format": [
+            "2 v : maps, tables ; 17 cm."
+          ],
+          "identifier": [
+            "$$COCLC$$V234101229"
+          ],
+          "creationdate": [
+            "1975"
+          ],
+          "lds29": [
+            "Includes index",
+            "Reprinted from the book originally published in 1907, under the title: Jerusalem, the topography, economics and history from the earliest times to A.D. 70",
+            "V. 1. The Topography, Economics and Historical Geography of Jerusalem.-- v. 2. History of Jerusalem."
+          ],
+          "creator": [
+            "Smith, George Adam, 1856-1942$$QSmith, George Adam"
+          ],
+          "publisher": [
+            "Jerusalem : Ariel Pub. House"
+          ],
+          "mms": [
+            "99342939208422"
+          ],
+          "addtitle": [
+            "History of Jerusalem.",
+            "The history of Jerusalem.",
+            "The topography, economics and historical geography of Jerusalem.",
+            "Topography, economics and historical geography of Jerusalem."
+          ],
+          "contents": [
+            "Vol. 1 -- Introduction: The Essential City -- The Topography: Sites and Names -- The Site of the City -- Facts and Questions in the Ancient Topography -- The Geology -- Earthquakes, Springs and Dragons -- The Waters of Jerusalem -- Sion, Ophel and 'The City of David' -- The Valley of Hinnom -- The Walls of Jerusalem -- The Name Jerusalem and Its History -- Other Names for the City -- The Economics and Politics -- A General Statement for the Economic Problems -- The Ethnic and Economic Origins of Jerusalem -- The City Lands -- The Natural resources of Jerusalem -- Commerce and Imports -- The Royal Revenues: Estates, Tribute, Tithes, Taxation -- The Temple Revenues, Properties and Finance -- Trades, Crafts and Industries -- Government and Police -- 'The Multitude'",
+            "Vol. 2 -- The Prelude: Ard-Khiba, c. 1400 B.C. -- The Conquest by David, c. 1000 B.C. -- Solomon and the Temple, c. 970-933 B.C. -- From Rehoboam to Ahaz, c. 933-720 B.C. -- Isaiah's Jerusalem, from 740 Onwards -- Hezekiah and Sennacherib, c. 720-685 -- Jerusalem under Menasseh, c. 638-608 -- Josiah: Jerusalem and Deuteronomy, c. 638-608 Jeremiah's Jerusalem, c. 625-586 -- The Desolate City, 586-537 -- The Ideal City and the Real -- The Second Temple, From Zechariah to 'Malachi', 516-460 -- Ezra and Nehemiah, 458(?)-431 B.C. -- The Rest of the Persian Period, 431-332 B.C. -- The Jew and the Greek, 332-168 B.C. -- Jerusalem under the Maccabees and the Hasmoneans, 168-38 B.C. -- Herod, The Romans and Jerusalem, 37-4 B.C. -- Herod's Castle and Temple -- The Temple and the Lord -- Jerusalem of the Gospels"
+          ],
+          "place": [
+            "Jerusalem :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 2"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "135435830"
+          ],
+          "subject": [
+            "Jerusalem (Israel) -- Description and travel",
+            "Jerusalem (Israel) -- Historical geography"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99342939208422"
+          ],
+          "recordid": [
+            "alma99342939208422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99342939208422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.309564"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "987007268136405171"
+          ],
+          "originatingSystemIDSubject": [
+            "987007539106505171",
+            "987007472546705171"
+          ],
+          "aulast": [
+            "Smith"
+          ],
+          "aufirst": [
+            "George Adam"
+          ],
+          "auinit": [
+            "G"
+          ],
+          "au": [
+            "Smith, George Adam"
+          ],
+          "creatorfull": [
+            "$$NSmith, George Adam$$LSmith$$FGeorge Adam$$Rauthor"
+          ],
+          "addtitle": [
+            "History of Jerusalem.",
+            "The history of Jerusalem.",
+            "The topography, economics and historical geography of Jerusalem.",
+            "Topography, economics and historical geography of Jerusalem."
+          ],
+          "date": [
+            "1975"
+          ],
+          "cop": [
+            "Jerusalem"
+          ],
+          "pub": [
+            "Ariel Pub. House"
+          ],
+          "oclcid": [
+            "(ocolc)234101229"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Jerusalem."
+          ]
+        },
+        "sort": {
+          "title": [
+            "Jerusalem."
+          ],
+          "author": [
+            "Smith, George Adam, 1856-1942"
+          ],
+          "creationdate": [
+            "1975"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    }
+  ]
+}

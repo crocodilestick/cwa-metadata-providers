@@ -1,0 +1,159 @@
+{
+  "info": {
+    "totalResultsLocal": 3954,
+    "totalResultsPC": -1,
+    "total": 3954,
+    "first": 1,
+    "last": 50
+  },
+  "docs": [
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99621377408422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "Herzl."
+          ],
+          "format": [
+            "29 leaves ; 28 cm."
+          ],
+          "identifier": [
+            "$$COCLC$$V1010311822"
+          ],
+          "creationdate": [
+            "1950"
+          ],
+          "lds29": [
+            "Cover title."
+          ],
+          "creator": [
+            "ha-Bonim Deror (North America) author$$Qha-Bonim Deror (North America)"
+          ],
+          "publisher": [
+            "N.Y.C. : Habonim Labor Zionist Youth"
+          ],
+          "description": [
+            "\"Objective: to create a picture of Herzl the man, and look through his life and activities, the concept and ideology of the World Zionist Movement\"--page 1."
+          ],
+          "mms": [
+            "99621377408422"
+          ],
+          "contents": [
+            "Introduction -- Background material -- Peulot -- Plays -- Stories."
+          ],
+          "place": [
+            "N.Y.C.] :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 1"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "115481420"
+          ],
+          "subject": [
+            "Herzl, Theodor, 1860-1904 -- Study and teaching",
+            "Zionist Organization",
+            "ha-Bonim Deror (North America)",
+            "Jews -- Education -- North America",
+            "Zionism -- North America"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99621377408422"
+          ],
+          "recordid": [
+            "alma99621377408422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99621377408422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.2319746"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "987010489576705171"
+          ],
+          "originatingSystemIDSubject": [
+            "987007298138405171",
+            "987007287237605171",
+            "987010489576705171"
+          ],
+          "aucorp": [
+            "ha-Bonim Deror (North America) author"
+          ],
+          "date": [
+            "1950"
+          ],
+          "abstract": [
+            "\"Objective: to create a picture of Herzl the man, and look through his life and activities, the concept and ideology of the World Zionist Movement\"--page 1."
+          ],
+          "cop": [
+            "N.Y.C"
+          ],
+          "pub": [
+            "[Habonim Labor Zionist Youth]"
+          ],
+          "oclcid": [
+            "(ocolc)1010311822"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Herzl."
+          ]
+        },
+        "sort": {
+          "title": [
+            "Herzl."
+          ],
+          "author": [
+            "ha-Bonim Deror (North America) author"
+          ],
+          "creationdate": [
+            "1950"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    }
+  ]
+}

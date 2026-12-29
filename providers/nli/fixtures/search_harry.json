@@ -1,0 +1,572 @@
+{
+  "info": {
+    "totalResultsLocal": 19,
+    "totalResultsPC": -1,
+    "total": 19,
+    "first": 1,
+    "last": 10
+  },
+  "docs": [
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99309317508422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "heb"
+          ],
+          "title": [
+            "הארי פוטר ומסדר עוף החול "
+          ],
+          "format": [
+            "887 עמודים : איורים ; 21 ס\"מ."
+          ],
+          "identifier": [
+            "$$CISBN$$V965511564X;$$CISBN$$V9789655115642;$$COCLC$$V233465736"
+          ],
+          "creationdate": [
+            "2003"
+          ],
+          "lds29": [
+            "על שדרת הספר: שנה ה'"
+          ],
+          "creator": [
+            "רולינג, ג'יי. קיי., 1965- מחבר$$Qרולינג, ג'יי. קיי."
+          ],
+          "publisher": [
+            "תל-אביב : משכל"
+          ],
+          "description": [
+            "בקצה מסדרון דומם ניצבת דלת. הדלת הזאת רודפת את הארי פוטר בחלומותיו. מדוע הוא מתעורר באמצע הלילה בצרחות אימה? הנה רק כמה מהדברים שמטרידים את הארי השנה:* מורָה להתגוננות מפני כוחות האופל, בעלת אישיות של דבש מורעל* גמדון-בית ממורמר ונוטף ארס* רון בתפקיד השומר בקבוצת הקווידיץ' של גריפינדור* האימה של בחינות הבגרות בסוף שנה ... וכמובן, גם האיום הגובר מצד זה-שאין-לנקוב-בשמו. בכרך החמישי, והעשיר ביותר עד כה בסידרת שבעת הספרים של ג'יי. קיי. רולינג, הארי פוטר נאלץ להתמודד עם הממשל ההפכפך של עולם הקסמים ועם אוזלת ידם של השלטונות בהוגוורטס. למרות זאת (ואולי בזכות זאת) הוא מגלה בחבריו עומקים שלא הכיר עד כה, וזוכה לקבל מהם כוח, נאמנות חסרת גבולות והקרבה קשה מנשוא. ולצד כל הקשיים וההרפתקאות – הארי בן ה - 15 טועם את טעמה ראשונה של נשיקה ראשונה ואהבת נעורים. העלילה כבדה (וגם הספר שוקל לא מעט), אבל הקוראים יגמעו כל מילה בשקיקה, וכשיגיע הזמן להיפרד מהוגוורטס, גם הם, כמו הארי, ישתוקקו כבר לעלות על הרכבת הבאה בחזרה לשם. -- אתר עברית"
+          ],
+          "mms": [
+            "99309317508422"
+          ],
+          "contributor": [
+            "בר הלל סמו, גילי, 1974- מתרגם$$Qבר הלל סמו, גילי",
+            "גראנפרה, מרי מאייר$$Qגראנפרה, מרי",
+            "Rowling, J. K.$$QRowling, J. K."
+          ],
+          "addtitle": [
+            "Title page verso: Harry Potter and the order of the phoenix / J.K. Rowling.",
+            "הרי פוטר ומסדר עוף החול."
+          ],
+          "series": [
+            "ספרי עלית הגג$$Qספרי עלית הגג",
+            "ספרי עלית הגג.$$Qספרי עלית הגג.",
+            "פרוזה (ידיעות אחרונות)$$Qפרוזה (ידיעות אחרונות)",
+            "רולינג, ג'יי. קיי., 1965- הארי פוטר (סדרה) ; 5.$$Qהארי פוטר (סדרה) "
+          ],
+          "genre": [
+            "Translations into Hebrew",
+            "Juvenile fiction",
+            "Young adult fiction"
+          ],
+          "unititle": [
+            "Harry Potter and the order of the phoenix. Hebrew"
+          ],
+          "includes": [
+            "רולינג, ג'יי. קיי., 1965- Harry Potter and the order of the phoenix. Hebrew$$Qרולינג, ג'יי. קיי., 1965- Harry Potter and the order of the phoenix. Hebrew",
+            "Translation of: Rowling, J. K. Harry Potter and the Order of the Phoenix$$QRowling, J. K. Harry Potter and the Order of the Phoenix"
+          ],
+          "place": [
+            "תל-אביב :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 24"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "172850540"
+          ],
+          "lds12": [
+            "036200026779"
+          ],
+          "subject": [
+            "Granger, Hermione (Fictitious character)",
+            "Potter, Harry (Fictitious character)",
+            "Weasley, Ron (Fictitious character)",
+            "English literature Translations into Hebrew -- 21st century$$QEnglish literature Translations into Hebrew -- 21st century -- Translations into Hebrew",
+            "Hogwarts School of Witchcraft and Wizardry (Imaginary organization) Juvenile fiction$$QHogwarts School of Witchcraft and Wizardry (Imaginary organization) Juvenile fiction -- Juvenile fiction",
+            "Magic Juvenile fiction$$QMagic Juvenile fiction -- Juvenile fiction",
+            "Schools Juvenile fiction$$QSchools Juvenile fiction -- Juvenile fiction",
+            "Wizards Juvenile fiction$$QWizards Juvenile fiction -- Juvenile fiction",
+            "England Juvenile fiction$$QEngland Juvenile fiction -- Juvenile fiction"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99309317508422"
+          ],
+          "recordid": [
+            "alma99309317508422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99309317508422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "2.5975642"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "987007267477905171"
+          ],
+          "originatingSystemIDSubject": [
+            "987007319672805171",
+            "987007334027005171",
+            "987007370917405171",
+            "987007561856105171"
+          ],
+          "originatingSystemIDContributor": [
+            "987007282280605171",
+            "987007311031205171",
+            "987007405118405171"
+          ],
+          "aulast": [
+            "רולינג"
+          ],
+          "aufirst": [
+            "ג'יי. קיי."
+          ],
+          "auinit": [
+            "ג"
+          ],
+          "au": [
+            "רולינג, ג'יי. קיי."
+          ],
+          "addau": [
+            "בר הלל סמו, גילי",
+            "גראנפרה, מרי"
+          ],
+          "seriesau": [
+            "רולינג, ג'יי. קיי., 1965-"
+          ],
+          "creatorfull": [
+            "$$Nרולינג, ג'יי. קיי.$$Lרולינג$$Fג'יי. קיי.$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$Nבר הלל סמו, גילי$$Lבר הלל סמו$$Fגילי$$Rcontributor",
+            "$$Nגראנפרה, מרי$$Rcontributor"
+          ],
+          "addtitle": [
+            "Harry Potter and the order of the phoenix",
+            "הרי פוטר ומסדר עוף החול."
+          ],
+          "date": [
+            "2003"
+          ],
+          "isbn": [
+            "965511564X",
+            "9789655115642"
+          ],
+          "abstract": [
+            "בקצה מסדרון דומם ניצבת דלת. הדלת הזאת רודפת את הארי פוטר בחלומותיו. מדוע הוא מתעורר באמצע הלילה בצרחות אימה? הנה רק כמה מהדברים שמטרידים את הארי השנה:* מורָה להתגוננות מפני כוחות האופל, בעלת אישיות של דבש מורעל* גמדון-בית ממורמר ונוטף ארס* רון בתפקיד השומר בקבוצת הקווידיץ' של גריפינדור* האימה של בחינות הבגרות בסוף שנה ... וכמובן, גם האיום הגובר מצד זה-שאין-לנקוב-בשמו. בכרך החמישי, והעשיר ביותר עד כה בסידרת שבעת הספרים של ג'יי. קיי. רולינג, הארי פוטר נאלץ להתמודד עם הממשל ההפכפך של עולם הקסמים ועם אוזלת ידם של השלטונות בהוגוורטס. למרות זאת (ואולי בזכות זאת) הוא מגלה בחבריו עומקים שלא הכיר עד כה, וזוכה לקבל מהם כוח, נאמנות חסרת גבולות והקרבה קשה מנשוא. ולצד כל הקשיים וההרפתקאות – הארי בן ה - 15 טועם את טעמה ראשונה של נשיקה ראשונה ואהבת נעורים. העלילה כבדה (וגם הספר שוקל לא מעט), אבל הקוראים יגמעו כל מילה בשקיקה, וכשיגיע הזמן להיפרד מהוגוורטס, גם הם, כמו הארי, ישתוקקו כבר לעלות על הרכבת הבאה בחזרה לשם. -- אתר עברית"
+          ],
+          "cop": [
+            "תל-אביב"
+          ],
+          "pub": [
+            "משכל"
+          ],
+          "oclcid": [
+            "(ocolc)233465736"
+          ],
+          "seriestitle": [
+            "ספרי עלית הגג"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "הארי פוטר ומסדר עוף החול"
+          ]
+        },
+        "sort": {
+          "title": [
+            "הארי פוטר ומסדר עוף החול /"
+          ],
+          "author": [
+            "רולינג, ג'יי. קיי., 1965- מחבר"
+          ],
+          "creationdate": [
+            "2003"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99477654908422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "heb"
+          ],
+          "title": [
+            "הארי פוטר : ומסדר עוף החול "
+          ],
+          "format": [
+            "887 ע' : איורים ; 21 ס\"מ."
+          ],
+          "creationdate": [
+            "2003"
+          ],
+          "creator": [
+            "רולינג, ג'יי. קיי., 1965-$$Qרולינג, ג'יי. קיי."
+          ],
+          "publisher": [
+            "תל אביב : ידיעות אחרונות"
+          ],
+          "mms": [
+            "99477654908422"
+          ],
+          "contributor": [
+            "בר הלל סמו, גילי, 1974- מתרגמת$$Qבר הלל סמו, גילי",
+            "גראנפרה, מרי מאיירת$$Qגראנפרה, מרי"
+          ],
+          "series": [
+            "הארי פוטר ; 5$$Qהארי פוטר "
+          ],
+          "place": [
+            "תל אביב :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 1"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "172850570"
+          ],
+          "subject": [
+            "כשפים",
+            "ספרות ילדים -- ספרי פנטסיה",
+            "Boarding schools",
+            "Magicians"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99477654908422"
+          ],
+          "recordid": [
+            "alma99477654908422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99477654908422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.86174506"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "987007267477905171"
+          ],
+          "originatingSystemIDContributor": [
+            "987007282280605171",
+            "987007311031205171"
+          ],
+          "aulast": [
+            "רולינג"
+          ],
+          "aufirst": [
+            "ג'יי. קיי."
+          ],
+          "auinit": [
+            "ג"
+          ],
+          "au": [
+            "רולינג, ג'יי. קיי."
+          ],
+          "addau": [
+            "בר הלל סמו, גילי",
+            "גראנפרה, מרי"
+          ],
+          "creatorfull": [
+            "$$Nרולינג, ג'יי. קיי.$$Lרולינג$$Fג'יי. קיי.$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$Nבר הלל סמו, גילי$$Lבר הלל סמו$$Fגילי$$Rcontributor",
+            "$$Nגראנפרה, מרי$$Rcontributor"
+          ],
+          "date": [
+            "2003"
+          ],
+          "cop": [
+            "תל אביב"
+          ],
+          "pub": [
+            "ידיעות אחרונות"
+          ],
+          "oclcid": [
+            "(uli-c)172850570"
+          ],
+          "seriestitle": [
+            "הארי פוטר ; 5"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "הארי פוטר : ומסדר עוף החול"
+          ]
+        },
+        "sort": {
+          "title": [
+            "הארי פוטר : ומסדר עוף החול /"
+          ],
+          "author": [
+            "רולינג, ג'יי. קיי., 1965-"
+          ],
+          "creationdate": [
+            "2003"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/996402079908422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "ara"
+          ],
+          "title": [
+            "هاري بوتر وجماعة العنقاء "
+          ],
+          "format": [
+            "928 صفحة؛ 20 سم."
+          ],
+          "identifier": [
+            "$$CISBN$$V6221133323512"
+          ],
+          "creationdate": [
+            "2020"
+          ],
+          "lds29": [
+            "نُشِرَ في الأصل في اللغة الانجليزية في سنة 2003."
+          ],
+          "creator": [
+            "رولينج، ج. ك.، 1965- مؤلف$$Qرولينج، ج. ك.،"
+          ],
+          "publisher": [
+            "القاهرة : نهضة مصر،"
+          ],
+          "description": [
+            "أنزل \"دمبلدور\" يديه ونظر إلى \"هاري\" من فوق نظارته..وقال: \"أخيرًا، حان الوقت لقول ما كان يجب أن أخبرك به منذ خمسو أعوام يا \"هاري\". اجلس من فضلك، سأخبرك بكل شيء\". تُرَى، ما الأسرار المخبأة عن \"هاري\" منذ عامه الأول بمدرسة \"هوجوورتس\" لتعليم السحر، حتى الآن؟ هذا ما ستعرفه عند قراءتك للطبعة الجديدة من قصة \"هاري بوتر وجماعة العنقاء\"."
+          ],
+          "mms": [
+            "996402079908422"
+          ],
+          "addtitle": [
+            "Harry Potter and the Order of the Phoenix / J.K Rowling, translation: Rajaa' Abdallah.",
+            "הארי פוטר ומסדר עוף החול / ג.ק רולינג, תרגום: רג'א' עבדאללה."
+          ],
+          "series": [
+            "Rowling, J. K. Harry Potter series$$QHarry Potter series"
+          ],
+          "genre": [
+            "Juvenile fiction",
+            "דרמה",
+            "Fiction"
+          ],
+          "unititle": [
+            "Harry Potter Arabic."
+          ],
+          "includes": [
+            "رولينج، ج. ك.، 1965- Harry Potter Arabic.$$Qرولينج، ج. ك.، 1965- Harry Potter Arabic."
+          ],
+          "place": [
+            "القاهرة :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 1"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "203101266"
+          ],
+          "subject": [
+            "Hogwarts School of Witchcraft and Wizardry (Imaginary organization) Juvenile fiction$$QHogwarts School of Witchcraft and Wizardry (Imaginary organization) Juvenile fiction -- Juvenile fiction",
+            "Magic Juvenile fiction$$QMagic Juvenile fiction -- Juvenile fiction",
+            "Schools Juvenile fiction$$QSchools Juvenile fiction -- Juvenile fiction",
+            "Wizards Juvenile fiction$$QWizards Juvenile fiction -- Juvenile fiction",
+            "פוטר, הארי (דמות פיקטיבית) דרמה$$Qפוטר, הארי (דמות פיקטיבית) דרמה -- דרמה",
+            "England Fiction$$QEngland Fiction -- Fiction"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "996402079908422"
+          ],
+          "recordid": [
+            "alma996402079908422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "996402079908422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.009837912"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "987007267477905171"
+          ],
+          "originatingSystemIDSubject": [
+            "987007465819605171"
+          ],
+          "aulast": [
+            "رولينج، ج. ك.،"
+          ],
+          "au": [
+            "رولينج، ج. ك.،"
+          ],
+          "seriesau": [
+            "Rowling, J. K"
+          ],
+          "creatorfull": [
+            "$$Nرولينج، ج. ك.،$$Lرولينج، ج. ك.،$$F$$Rauthor"
+          ],
+          "addtitle": [
+            "Harry Potter and the Order of the Phoenix",
+            "הארי פוטר ומסדר עוף החול"
+          ],
+          "date": [
+            "2020"
+          ],
+          "isbn": [
+            "6221133323512"
+          ],
+          "abstract": [
+            "أنزل \"دمبلدور\" يديه ونظر إلى \"هاري\" من فوق نظارته..وقال: \"أخيرًا، حان الوقت لقول ما كان يجب أن أخبرك به منذ خمسو أعوام يا \"هاري\". اجلس من فضلك، سأخبرك بكل شيء\". تُرَى، ما الأسرار المخبأة عن \"هاري\" منذ عامه الأول بمدرسة \"هوجوورتس\" لتعليم السحر، حتى الآن؟ هذا ما ستعرفه عند قراءتك للطبعة الجديدة من قصة \"هاري بوتر وجماعة العنقاء\"."
+          ],
+          "cop": [
+            "القاهرة"
+          ],
+          "pub": [
+            "نهضة مصر،"
+          ],
+          "oclcid": [
+            "(uli-c)203101266"
+          ],
+          "seriestitle": [
+            "Rowling, J. K. Harry Potter series"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "هاري بوتر وجماعة العنقاء"
+          ]
+        },
+        "sort": {
+          "title": [
+            "هاري بوتر وجماعة العنقاء /"
+          ],
+          "author": [
+            "رولينج، ج. ك.، 1965- مؤلف"
+          ],
+          "creationdate": [
+            "2020"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,769 @@
+{
+  "info": {
+    "totalResultsLocal": 7951,
+    "totalResultsPC": -1,
+    "total": 7951,
+    "first": 1,
+    "last": 50
+  },
+  "docs": [
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99545028808422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "The balabuste's choice : gluten free : revised Pesach cookbook."
+          ],
+          "format": [
+            "285 pages : color illustrations ; 25 cm."
+          ],
+          "identifier": [
+            "$$CISBN$$V1583308644;$$COCLC$$V985870291"
+          ],
+          "creationdate": [
+            "2016"
+          ],
+          "lds29": [
+            "Includes index."
+          ],
+          "publisher": [
+            "Brooklyn, NY : Balabuste's Choice Cookbook Committee"
+          ],
+          "mms": [
+            "99545028808422"
+          ],
+          "contributor": [
+            "Balabuste's Choice Cookbook Committee issuing body$$QBalabuste's Choice Cookbook Committee"
+          ],
+          "addtitle": [
+            "On back cover: Balabuste's choice Pesach cookbook."
+          ],
+          "genre": [
+            "Recipes"
+          ],
+          "place": [
+            "Brooklyn, NY :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 1"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "155990520"
+          ],
+          "subject": [
+            "Gluten-free diet Recipes$$QGluten-free diet Recipes -- Recipes",
+            "Jewish cooking",
+            "Passover cooking"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99545028808422"
+          ],
+          "recordid": [
+            "alma99545028808422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99545028808422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.0021171195"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDContributor": [
+            "987007564220505171",
+            "987007501053705171"
+          ],
+          "addau": [
+            "Balabuste's Choice Cookbook Committee issuing body"
+          ],
+          "addtitle": [
+            "Balabuste's choice Pesach cookbook."
+          ],
+          "date": [
+            "2016"
+          ],
+          "isbn": [
+            "1583308644"
+          ],
+          "cop": [
+            "Brooklyn, NY"
+          ],
+          "pub": [
+            "Balabuste's Choice Cookbook Committee"
+          ],
+          "oclcid": [
+            "(ocolc)985870291"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "The balabuste's choice : gluten free : revised Pesach cookbook."
+          ]
+        },
+        "sort": {
+          "title": [
+            "balabuste's choice : gluten free : revised Pesach cookbook."
+          ],
+          "author": [
+            "Balabuste's Choice Cookbook Committee issuing body"
+          ],
+          "creationdate": [
+            "2016"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99414025808422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "The balabuste's choice kosher cookbook."
+          ],
+          "format": [
+            "v, 289 pages, 32 pages of plates : color illustrations ; 27 cm."
+          ],
+          "identifier": [
+            "$$CISBN$$V0967471605;$$CISBN$$V9780967471600;$$COCLC$$V44489443"
+          ],
+          "creationdate": [
+            "1999"
+          ],
+          "publisher": [
+            "Brooklyn, NY : Cookbook Committee of Pupa"
+          ],
+          "mms": [
+            "99414025808422"
+          ],
+          "contributor": [
+            "Cookbook Committee of Pupa (Brooklyn, New York, N.Y.) issuing body$$QCookbook Committee of Pupa (Brooklyn, New York, N.Y.)"
+          ],
+          "addtitle": [
+            "Kosher cookbook"
+          ],
+          "genre": [
+            "Cookbooks"
+          ],
+          "place": [
+            "Brooklyn, NY :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 1"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "155990500"
+          ],
+          "subject": [
+            "Jewish cooking"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99414025808422"
+          ],
+          "recordid": [
+            "alma99414025808422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99414025808422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.0019993677"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDContributor": [
+            "987007564220505171",
+            "987007420570805171"
+          ],
+          "addau": [
+            "Cookbook Committee of Pupa (Brooklyn, New York, N.Y.) issuing body"
+          ],
+          "addtitle": [
+            "Kosher cookbook"
+          ],
+          "date": [
+            "1999 - 1999",
+            "1999"
+          ],
+          "isbn": [
+            "0967471605",
+            "9780967471600"
+          ],
+          "cop": [
+            "Brooklyn, NY"
+          ],
+          "pub": [
+            "Cookbook Committee of Pupa"
+          ],
+          "oclcid": [
+            "(ocolc)44489443"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "The balabuste's choice kosher cookbook."
+          ]
+        },
+        "sort": {
+          "title": [
+            "balabuste's choice kosher cookbook."
+          ],
+          "author": [
+            "Cookbook Committee of Pupa (Brooklyn, New York, N.Y.) issuing body"
+          ],
+          "creationdate": [
+            "1999"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99347497808422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "The balabuste's choice 2 : kosher cookbook "
+          ],
+          "format": [
+            "477 : col. ill ; 25 cm."
+          ],
+          "identifier": [
+            "$$CISBN$$V1467553891;$$CISBN$$V9781467553896;$$COCLC$$V870271647"
+          ],
+          "creationdate": [
+            "2013"
+          ],
+          "lds29": [
+            "Includes index."
+          ],
+          "publisher": [
+            "Brooklyn, N.Y : The Committee"
+          ],
+          "mms": [
+            "99347497808422"
+          ],
+          "contributor": [
+            "Balabuste's Choice Cookbook Committee$$QBalabuste's Choice Cookbook Committee"
+          ],
+          "addtitle": [
+            "Balabuste's choice two",
+            "Kosher cookbook"
+          ],
+          "place": [
+            "Brooklyn, N.Y :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 1"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "155990490"
+          ],
+          "subject": [
+            "Jewish cooking"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99347497808422"
+          ],
+          "recordid": [
+            "alma99347497808422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99347497808422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.0016337587"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDContributor": [
+            "987007501053705171"
+          ],
+          "addau": [
+            "Balabuste's Choice Cookbook Committee"
+          ],
+          "addtitle": [
+            "Balabuste's choice two",
+            "Kosher cookbook"
+          ],
+          "date": [
+            "2013"
+          ],
+          "isbn": [
+            "1467553891",
+            "9781467553896"
+          ],
+          "cop": [
+            "Brooklyn, N.Y"
+          ],
+          "pub": [
+            "The Committee"
+          ],
+          "oclcid": [
+            "(ocolc)870271647"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "The balabuste's choice 2 : kosher cookbook"
+          ]
+        },
+        "sort": {
+          "title": [
+            "balabuste's choice 2 : kosher cookbook /"
+          ],
+          "author": [
+            "Balabuste's Choice Cookbook Committee"
+          ],
+          "creationdate": [
+            "2013"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/995456123908422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "Avocado Cookbook."
+          ],
+          "format": [
+            "1 online resource (155 pages)"
+          ],
+          "identifier": [
+            "$$CISBN$$V164739628X;$$CISBN$$V9781647396282;$$COCLC$$V1405863137;$$CISBN$$V9781647396275"
+          ],
+          "creationdate": [
+            "2020"
+          ],
+          "creator": [
+            "Richeson, Lauren Paige.$$QRicheson, Lauren Paige."
+          ],
+          "publisher": [
+            "Naperville : Callisto Media Inc."
+          ],
+          "description": [
+            "Go beyond guac and toast--55 amazing avocado recipes for every meal Avocado aficionados, rejoice!Finally, an avocado cookbook dedicated entirely to the glamorous green fruit that's captured the hearts of so many."
+          ],
+          "mms": [
+            "995456123908422"
+          ],
+          "edition": [
+            "1st ed."
+          ],
+          "contents": [
+            "Intro -- Cover -- Title Page -- Copyright Page -- Dedication -- Contents -- Introduction -- Chapter 1: Avocado Obsession -- Chapter 2: Breakfast -- Green Goddess Smoothie Bowl -- Creamy Banana-and-Avocado Overnight Oats -- Savory Egg-and-Salmon Avo Oatmeal -- Chorizo, Egg, and Avocado Cups -- Squash, Red Pepper, and Feta Frittavo -- Very Verde Shakshuka -- Fluffy Avocado-and-Raspberry Flapjacks -- Chocolatey Sunflower Seed and Avocado Muffins -- Chapter 3: Apps, Snacks &amp -- Sides -- Chili and Lime Avo Crisps -- Tangy Shrimp-and-Avocado Ceviche -- Avo Fries with Lime Mayo -- Heavenly Deviled Eggs -- Avocado-Stuffed Pepper Jack Jalapeños -- Avocado-Stuffed Plantain Scoops -- Loaded Sweet Potato Nachos -- Sweet Avocado Spring Rolls with Lemon-Tahini Dipping Sauce -- Baked Brie with Sliced Avocado and Pomegranate Seeds -- California Caprese Skewers -- Avocado Toast: Apps, Snacks &amp -- Sides Edition -- Chapter 4: Salads, Soups &amp -- Sandwiches -- Creamy Avocado Coleslaw -- Southwestern Succotash -- Avo-Cobb-o Steak Salad with Creamy Blue Cheese Dressing -- Kickin' Avocado Chicken Salad -- Roasted Yellow Pepper and Avocado Bisque -- Pesto, Parmesan, and Avocado Toasties -- Refreshing Cilantro, Lime, and Avocado Soup -- The \"Godmother\" Collard Green Heroine Wraps -- Marinated Mushroom and Fried Avocado Fajita Salad -- Summer-Ready Watermelon, Feta, and Avocado Salad -- Avocado Toast: Salads, Soups &amp -- Sandwiches Edition -- Chapter 5: Mains -- Sesame Shrimp-and-Avocado Lettuce Wraps -- Pineapple-Lime Chutney and Salmon-Stuffed Avocados -- The Best Avo-Bean Burgers -- Avocado, Corn, and Chicken Fritters with Zesty Lime Sour Cream -- Prosciutto and Double-Cheese Pizza with Creamy Avocado Sauce -- Mediterranean-Style Chicken Breasts with Tangy Avocado Tapenade -- Turkey, Cheddar, and Avocado Meatballs with Garlic Cauliflower Mash.",
+            "Aji Verde Enchiladas -- Eggplant Parmesan with Creamy Avocado Pesto -- Next-Level Broccoli-and-Cheese Casserole -- Chapter 6: Dips, Spreads &amp -- Condiments -- Aji Verde Sauce -- Avocado Blanco Dip -- Creamy Avocado Pesto -- Jalapeño and Avocado Hummus -- Tangy Avocado Tapenade -- LP's Spoon-Lickin' Roasted Garlic Guac -- Rosemary-Avocado Compound Butter -- Strawberry-Avocado Jam -- Avocado Hollandaise -- Chapter 7: Drinks &amp -- Desserts -- Frozen Avo-Rita -- Avo-Citrus Smoothie -- Creamy Avocado Ice Pops -- Avocado, Date, and Nut Truffles -- Mango, Raspberry, and Avocado Cupcakes -- Key Lime and Avocado Pie -- Papaya and Avocado Panna Cotta -- Avocado and Almond Butter Chocolate Chip Cookies -- Avocado Toast: Dessert Edition -- Measurement Conversions -- Acknowledgments -- About the Author."
+          ],
+          "relation": [
+            "$$Cform$$VPrint version: Richeson, Lauren Paige Avocado Cookbook Naperville : Callisto Media Inc.,c2020$$QAvocado Cookbook"
+          ],
+          "place": [
+            "Naperville :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 4"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "201288284"
+          ],
+          "subject": [
+            "Cooking (Avocado)"
+          ],
+          "mesh": [
+            "Cookbook"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "995456123908422"
+          ],
+          "recordid": [
+            "alma995456123908422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "995456123908422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.0013974844"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "aulast": [
+            "Richeson"
+          ],
+          "aufirst": [
+            "Lauren Paige."
+          ],
+          "auinit": [
+            "L"
+          ],
+          "au": [
+            "Richeson, Lauren Paige."
+          ],
+          "creatorfull": [
+            "$$NRicheson, Lauren Paige.$$LRicheson$$FLauren Paige.$$Rauthor"
+          ],
+          "date": [
+            "2020"
+          ],
+          "isbn": [
+            "164739628X",
+            "9781647396282",
+            "9781647396275"
+          ],
+          "abstract": [
+            "Go beyond guac and toast--55 amazing avocado recipes for every meal Avocado aficionados, rejoice!Finally, an avocado cookbook dedicated entirely to the glamorous green fruit that's captured the hearts of so many."
+          ],
+          "cop": [
+            "Naperville"
+          ],
+          "pub": [
+            "Callisto Media Inc."
+          ],
+          "oclcid": [
+            "(ocolc)1405863137"
+          ],
+          "edition": [
+            "1st ed."
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Avocado Cookbook."
+          ]
+        },
+        "sort": {
+          "title": [
+            "Avocado Cookbook."
+          ],
+          "author": [
+            "Richeson, Lauren Paige."
+          ],
+          "creationdate": [
+            "2020"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/995457508608422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "Kids cookbook / vegan."
+          ],
+          "format": [
+            "1 online resource (70 pages)"
+          ],
+          "identifier": [
+            "$$CISBN$$V1647393825;$$CISBN$$V9781647393823;$$COCLC$$V1409685042;$$CISBN$$V9781647396107"
+          ],
+          "creationdate": [
+            "2020"
+          ],
+          "creator": [
+            "Musick, Barb.$$QMusick, Barb."
+          ],
+          "publisher": [
+            "Naperville : Callisto Media Inc."
+          ],
+          "description": [
+            "Easy, tasty vegan recipes for young chefs ages 8-12 Kids in the kitchen know how to have fun--and eat well, too!Have a blast cooking (and devouring) delicious meals with The Vegan Cookbook for Kids.This kids cookbook is packed with easy-to-follow recipes for flavorful vegan food."
+          ],
+          "mms": [
+            "995457508608422"
+          ],
+          "edition": [
+            "1st ed."
+          ],
+          "contents": [
+            "Intro -- Cover -- Title Page -- Copyright Page -- Dedication -- Contents -- Introduction -- Chapter One: Your Plant-Based Kitchen -- Chapter Two: Breakfast and Brunch -- Cinnamon Swirl Pancakes -- Fruity Sheet Pan Pancakes -- Blueberry French Toast Casserole -- Baked Tempeh Bacon -- Egg-Like Tofu Breakfast Sandwiches -- Breakfast Tacos -- Cherry-Berry Smoothies -- Yogurt, Granola, and Fruit Parfait -- Chapter Three: Snacks and Bites -- Breaded No-Chicken Nuggets -- Sweet 'n' Spicy Crispy Roasted Chickpeas -- Pizza Toast -- Spinach and Red Pepper Hummus Melts -- Chipotle-Sweet Potato Dip -- Creamy Buffalo Cauliflower Dip -- Almond Butter No-Bake Snack Balls -- Apple-Oat Bars -- Strawberry, Banana, and Peanut Butter Quesadillas -- Chapter Four: Soups, Salads, and Sandwiches -- Taco Soup -- Pizza Soup -- Easy 3-Bean Chili -- Fruity Spinach Salad -- Great Big Tofu Salad -- Southwestern Sweet Potato Salad -- Tu-NO Salad Sandwiches -- Avocado and Tomato Grilled Cheese Sandwiches -- Sweet 'n' Spicy Tempeh Pita Pockets -- Mixed Veggie and Hummus Wraps -- Chapter Five: Dinners and Family Feasts -- Veggie Lover's Pizza -- Veggie Fajitas -- Rice and Bean Burritos -- Enchilada Casserole -- Meatless Shepherd's Pie -- Veggie Potpie -- Creamy Bacon and Pea Pasta -- Sloppy Joe Casserole -- Baked Chickpea Burgers -- Sweet 'n' Sour Tofu -- Spaghetti and Beanballs -- Korean-Inspired Barbecue Bowls -- Cauliflower 'n' Cheese -- Spicy Peanut Noodles -- Coconut Curry Bowls -- Chapter Six: Desserts and Treats -- Peanut Butter-Coconut Cookies -- Chocolate Chip Cookies -- Baked Cinnamon Sugar Donuts -- Spiced Vanilla Pudding -- PB&amp -- J Ice Cream Pie -- Cookies 'n' Cream Cake -- Apple Crisp -- Salted Caramel Sundaes -- Measurement Conversions -- Resources -- Acknowledgments -- About the Author."
+          ],
+          "genre": [
+            "Cookbooks",
+            "Juvenile works"
+          ],
+          "relation": [
+            "$$Cform$$VPrint version: Musick, Barb Kids cookbook / vegan Naperville : Callisto Media Inc.,c2020$$QKids cookbook / vegan"
+          ],
+          "place": [
+            "Naperville :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 4"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "201228966"
+          ],
+          "subject": [
+            "Vegan cooking"
+          ],
+          "mesh": [
+            "Cookbook"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "995457508608422"
+          ],
+          "recordid": [
+            "alma995457508608422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "995457508608422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.0012458556"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "aulast": [
+            "Musick"
+          ],
+          "aufirst": [
+            "Barb."
+          ],
+          "auinit": [
+            "B"
+          ],
+          "au": [
+            "Musick, Barb."
+          ],
+          "creatorfull": [
+            "$$NMusick, Barb.$$LMusick$$FBarb.$$Rauthor"
+          ],
+          "date": [
+            "2020"
+          ],
+          "isbn": [
+            "1647393825",
+            "9781647393823",
+            "9781647396107"
+          ],
+          "abstract": [
+            "Easy, tasty vegan recipes for young chefs ages 8-12 Kids in the kitchen know how to have fun--and eat well, too!Have a blast cooking (and devouring) delicious meals with The Vegan Cookbook for Kids.This kids cookbook is packed with easy-to-follow recipes for flavorful vegan food."
+          ],
+          "cop": [
+            "Naperville"
+          ],
+          "pub": [
+            "Callisto Media Inc."
+          ],
+          "oclcid": [
+            "(ocolc)1409685042"
+          ],
+          "edition": [
+            "1st ed."
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Kids cookbook / vegan."
+          ]
+        },
+        "sort": {
+          "title": [
+            "Kids cookbook / vegan."
+          ],
+          "author": [
+            "Musick, Barb."
+          ],
+          "creationdate": [
+            "2020"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    }
+  ]
+}
