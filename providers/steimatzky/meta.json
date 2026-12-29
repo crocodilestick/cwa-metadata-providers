@@ -1,0 +1,17 @@
+{
+  "name": "Steimatzky",
+  "description": "Steimatzky (steimatzky.co.il), an Israeli bookshop: titles, authors, publishers, descriptions, covers, publication years, ISBNs, categories and languages",
+  "languages": [
+    "he"
+  ],
+  "regions": [
+    "IL"
+  ],
+  "author": "raphaelbahat",
+  "homepage": "https://www.steimatzky.co.il",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_cwa": "5.0.0",
+  "broken": false,
+  "broken_reason": ""
+}
