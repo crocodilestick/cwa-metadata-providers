@@ -1,0 +1,13 @@
+{
+  "errors": [
+    {
+      "message": "Variable \"$queryParam\" of non-null type \"String!\" must not be null.",
+      "locations": [
+        {
+          "line": 2,
+          "column": 5
+        }
+      ]
+    }
+  ]
+}

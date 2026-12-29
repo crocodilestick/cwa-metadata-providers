@@ -1,0 +1,13 @@
+{
+  "name": "Psik",
+  "description": "Psik (פסיק), the Hebrew digital library at ebooks.psik.io: titles, authors, descriptions, publishers, publication dates, covers, tags and categories, journal series and ISBNs for books and journal issues",
+  "languages": ["he"],
+  "regions": ["IL"],
+  "author": "raphaelbahat",
+  "homepage": "https://ebooks.psik.io",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_cwa": "5.0.0",
+  "broken": false,
+  "broken_reason": ""
+}
