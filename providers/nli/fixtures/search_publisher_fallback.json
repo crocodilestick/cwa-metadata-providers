@@ -1,0 +1,157 @@
+{
+  "info": {
+    "totalResultsLocal": 7134,
+    "totalResultsPC": -1,
+    "total": 7134,
+    "first": 1,
+    "last": 50
+  },
+  "docs": [
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99745492308422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "heb"
+          ],
+          "title": [
+            "לשון ורפואה בתנ\"ך; פשוטו של מקרא."
+          ],
+          "identifier": [
+            "$$COCLC$$V741113916"
+          ],
+          "creationdate": [
+            "1950"
+          ],
+          "creator": [
+            "מרגלית, דוד$$Qמרגלית, דוד"
+          ],
+          "publisher": [
+            "Tel Aviv"
+          ],
+          "mms": [
+            "99745492308422"
+          ],
+          "addtitle": [
+            "Language and medicine in the Bible.",
+            "פשוטו של מקרא"
+          ],
+          "place": [
+            "Tel Aviv,"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 24"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "169659570"
+          ],
+          "subject": [
+            "Bible",
+            "Medicine -- Religious aspects -- Judaism"
+          ],
+          "mesh": [
+            "History of Medicine",
+            "Medicine in Literature"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99745492308422"
+          ],
+          "recordid": [
+            "alma99745492308422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99745492308422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "2.5192872E-4"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "987007302656705171"
+          ],
+          "aulast": [
+            "מרגלית"
+          ],
+          "aufirst": [
+            "דוד"
+          ],
+          "auinit": [
+            "ד"
+          ],
+          "au": [
+            "מרגלית, דוד"
+          ],
+          "creatorfull": [
+            "$$Nמרגלית, דוד$$Lמרגלית$$Fדוד$$Rauthor"
+          ],
+          "addtitle": [
+            "Language and medicine in the Bible.",
+            "פשוטו של מקרא"
+          ],
+          "date": [
+            "1950"
+          ],
+          "cop": [
+            "Tel Aviv"
+          ],
+          "oclcid": [
+            "(ocolc)741113916"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "לשון ורפואה בתנ\"ך; פשוטו של מקרא."
+          ]
+        },
+        "sort": {
+          "title": [
+            "לשון ורפואה בתנ\"ך; פשוטו של מקרא."
+          ],
+          "author": [
+            "מרגלית, דוד"
+          ],
+          "creationdate": [
+            "1950"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    }
+  ]
+}

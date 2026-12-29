@@ -1,0 +1,503 @@
+{
+  "info": {
+    "totalResultsLocal": 4060,
+    "totalResultsPC": -1,
+    "total": 4060,
+    "first": 1,
+    "last": 50
+  },
+  "docs": [
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99653657308422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "hun"
+          ],
+          "title": [
+            "Bialik "
+          ],
+          "format": [
+            "167 p."
+          ],
+          "creationdate": [
+            "n.d"
+          ],
+          "creator": [
+            "Bialik, Hayyim Nahman, 1873-1934.$$QBialik, Hayyim Nahman"
+          ],
+          "publisher": [
+            "Hungarria : Mult es Jovo"
+          ],
+          "mms": [
+            "99653657308422"
+          ],
+          "contributor": [
+            "Patai, Jozsef editor$$QPatai, Jozsef"
+          ],
+          "place": [
+            "(Hungarria) :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 1"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "184070510"
+          ],
+          "subject": [
+            "Bialik, Hayyim Nahman, 1873-1934"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99653657308422"
+          ],
+          "recordid": [
+            "alma99653657308422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99653657308422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.27455923"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "987007258658005171"
+          ],
+          "originatingSystemIDSubject": [
+            "987007258658005171"
+          ],
+          "aulast": [
+            "Bialik"
+          ],
+          "aufirst": [
+            "Hayyim Nahman"
+          ],
+          "auinit": [
+            "H"
+          ],
+          "au": [
+            "Bialik, Hayyim Nahman"
+          ],
+          "addau": [
+            "Patai, Jozsef"
+          ],
+          "creatorfull": [
+            "$$NBialik, Hayyim Nahman$$LBialik$$FHayyim Nahman$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$NPatai, Jozsef$$LPatai$$FJozsef$$Reditor"
+          ],
+          "date": [
+            "n.d"
+          ],
+          "cop": [
+            "(Hungarria)"
+          ],
+          "pub": [
+            "Mult es Jovo"
+          ],
+          "oclcid": [
+            "(uli-c)184070510"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Bialik"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Bialik /"
+          ],
+          "author": [
+            "Bialik, Hayyim Nahman, 1873-1934."
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99706907408422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "eng;heb"
+          ],
+          "title": [
+            "C.N. Bialik : selected poems "
+          ],
+          "format": [
+            "184 p. : ill., map, port. ; 24 cm."
+          ],
+          "identifier": [
+            "$$CLC$$V2005298265;$$CISBN$$V1585673439;$$CISBN$$V9781585673438;$$COCLC$$V71015380"
+          ],
+          "creationdate": [
+            "2004"
+          ],
+          "creator": [
+            "Bialik, Hayyim Nahman, 1873-1934$$QBialik, Hayyim Nahman"
+          ],
+          "publisher": [
+            "New York, NY : Overlook Duckworth"
+          ],
+          "mms": [
+            "99706907408422"
+          ],
+          "contributor": [
+            "Aberbach, David, 1953-$$QAberbach, David"
+          ],
+          "series": [
+            "Jewish classics$$QJewish classics"
+          ],
+          "genre": [
+            "Poetry"
+          ],
+          "place": [
+            "New York, NY :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 1"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "103919690"
+          ],
+          "subject": [
+            "Bialik, Hayyim Nahman, 1873-1934"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99706907408422"
+          ],
+          "recordid": [
+            "alma99706907408422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99706907408422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "0.0011385219"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "987007258658005171"
+          ],
+          "originatingSystemIDSubject": [
+            "987007258658005171"
+          ],
+          "originatingSystemIDContributor": [
+            "987007257311105171"
+          ],
+          "aulast": [
+            "Bialik"
+          ],
+          "aufirst": [
+            "Hayyim Nahman"
+          ],
+          "auinit": [
+            "H"
+          ],
+          "au": [
+            "Bialik, Hayyim Nahman"
+          ],
+          "addau": [
+            "Aberbach, David"
+          ],
+          "creatorfull": [
+            "$$NBialik, Hayyim Nahman$$LBialik$$FHayyim Nahman$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$NAberbach, David$$LAberbach$$FDavid$$Rcontributor"
+          ],
+          "date": [
+            "2004"
+          ],
+          "isbn": [
+            "1585673439",
+            "9781585673438"
+          ],
+          "cop": [
+            "New York, NY"
+          ],
+          "pub": [
+            "Overlook Duckworth"
+          ],
+          "oclcid": [
+            "(ocolc)71015380"
+          ],
+          "lccn": [
+            "2005298265"
+          ],
+          "seriestitle": [
+            "Jewish classics"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "C.N. Bialik : selected poems"
+          ]
+        },
+        "sort": {
+          "title": [
+            "C.N. Bialik : selected poems /"
+          ],
+          "author": [
+            "Bialik, Hayyim Nahman, 1873-1934"
+          ],
+          "creationdate": [
+            "2004"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99658860208422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "spa"
+          ],
+          "title": [
+            "Poemas "
+          ],
+          "format": [
+            "150 pages : port ; 20 cm."
+          ],
+          "identifier": [
+            "$$COCLC$$V234079761"
+          ],
+          "creationdate": [
+            "1944, ©1938"
+          ],
+          "creator": [
+            "Bialik, Hayyim Nahman, 1873-1934.$$QBialik, Hayyim Nahman"
+          ],
+          "publisher": [
+            "Buenos Aires : Editorial Israel"
+          ],
+          "mms": [
+            "99658860208422"
+          ],
+          "contributor": [
+            "Mactas de Polak, Rebeca$$QMactas de Polak, Rebeca"
+          ],
+          "addtitle": [
+            "Poemas (Bialik, Chaim Nachman)"
+          ],
+          "edition": [
+            "Segunda edición"
+          ],
+          "series": [
+            "Biblioteca Israel. Ediciones judías en castellano ; 4$$QBiblioteca Israel. Ediciones judías en castellano ",
+            "Biblioteca Israel. Ediciones judías en castellano ; 4.$$QBiblioteca Israel."
+          ],
+          "contents": [
+            "Al lector -- Jaim Najman Bialik, su vida y su obra / Rebeca Mactas de Polak -- Su vida -- Su obra -- Los poemas de la cólera -- En la ciudad de la matanza -- En la degollación -- Yo sé que en una noche -- Los últimos muertos del desierto -- Los poemas íntimos -- El mar del silencio -- La rama desnuda -- Acógeme debajo de tus alas -- No adquirí yo la luz casualmente -- El cementerio -- No me ha anunciado Dios -- Al viento lancé mi lamento -- Anoche te observé -- Doblegóse mi alma -- Soledad -- Los poemas de la pena derramada -- Mi canto -- Una tarde de otoño -- Llamad a las serpientes -- Quisiera llorar -- La última palabra."
+          ],
+          "genre": [
+            "Translations into Spanish"
+          ],
+          "place": [
+            "Buenos Aires :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 2"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "103920110"
+          ],
+          "subject": [
+            "Hebrew poetry Translations into Spanish$$QHebrew poetry Translations into Spanish -- Translations into Spanish"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99658860208422"
+          ],
+          "recordid": [
+            "alma99658860208422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99658860208422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "8.3551736E-4"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "987007258658005171"
+          ],
+          "originatingSystemIDContributor": [
+            "987007312383305171"
+          ],
+          "aulast": [
+            "Bialik"
+          ],
+          "aufirst": [
+            "Hayyim Nahman"
+          ],
+          "auinit": [
+            "H"
+          ],
+          "au": [
+            "Bialik, Hayyim Nahman"
+          ],
+          "addau": [
+            "Mactas de Polak, Rebeca"
+          ],
+          "creatorfull": [
+            "$$NBialik, Hayyim Nahman$$LBialik$$FHayyim Nahman$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$NMactas de Polak, Rebeca$$LMactas de Polak$$FRebeca$$Rcontributor"
+          ],
+          "addtitle": [
+            "Poemas (Bialik, Chaim Nachman)"
+          ],
+          "date": [
+            "1944 - 1938",
+            "1944, ©1938"
+          ],
+          "cop": [
+            "Buenos Aires"
+          ],
+          "pub": [
+            "Editorial Israel"
+          ],
+          "oclcid": [
+            "(ocolc)234079761"
+          ],
+          "edition": [
+            "Segunda edición"
+          ],
+          "seriestitle": [
+            "Biblioteca Israel. Ediciones judías en castellano ; 4"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Poemas"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Poemas /"
+          ],
+          "author": [
+            "Bialik, Hayyim Nahman, 1873-1934."
+          ],
+          "creationdate": [
+            "1944"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    }
+  ]
+}

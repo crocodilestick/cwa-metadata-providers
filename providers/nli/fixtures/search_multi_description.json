@@ -1,0 +1,230 @@
+{
+  "info": {
+    "totalResultsLocal": 18,
+    "totalResultsPC": -1,
+    "total": 18,
+    "first": 1,
+    "last": 10
+  },
+  "docs": [
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu01.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/99626333308422",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "books"
+          ],
+          "language": [
+            "spa"
+          ],
+          "title": [
+            "Harry Potter y la orden del Fénix "
+          ],
+          "format": [
+            "893 pages ; 23 cm."
+          ],
+          "identifier": [
+            "$$CISBN$$V8478887423;$$CISBN$$V847888744X;$$CISBN$$V8478888535;$$CISBN$$V8478888756;$$CISBN$$V8478888845;$$CISBN$$V8478889019;$$CISBN$$V8498386985;$$CISBN$$V9788478887422;$$CISBN$$V9788478887446;$$CISBN$$V9788478888535;$$CISBN$$V9788478888757;$$CISBN$$V9788478888849;$$CISBN$$V9788478889013;$$CISBN$$V9788498386981;$$COCLC$$V54458294"
+          ],
+          "creationdate": [
+            "2004"
+          ],
+          "creator": [
+            "Rowling, J. K., author$$QRowling, J. K."
+          ],
+          "publisher": [
+            "Barcelona : Salamandra"
+          ],
+          "description": [
+            "Las tediosas vacaciones de verano en la casa de los tíos de Harry todavía no han acabado cuando Harry presiente que algo extraño está sucediento en academia Hogwarts. Cuando por fin comienza otro curso en el famoso colegio de magia y hechicería, sus temores vuelven realidad.",
+            "As Harry faces his upcoming fifth year at Hogwarts Academy, there are increasing rumors of dark times coming and of Lord Voldemort's return to power, and a secret anti-Voldemort society, The Order of the Phoenix, begins meeting again."
+          ],
+          "mms": [
+            "99626333308422"
+          ],
+          "contributor": [
+            "Rovira Ortega, Gemma translator$$QRovira Ortega, Gemma",
+            "Rowling, J. K.$$QRowling, J. K."
+          ],
+          "edition": [
+            "1a. ed."
+          ],
+          "series": [
+            "Rowling, J. K. Harry Potter series. Spanish ; 5.$$QHarry Potter series.",
+            "Serie Harry Potter ; 5$$QSerie Harry Potter "
+          ],
+          "genre": [
+            "Juvenile fiction",
+            "Coming-of-age fiction",
+            "Fantasy fiction",
+            "Fiction"
+          ],
+          "unititle": [
+            "Harry Potter and the Order of the Phoenix. Spanish"
+          ],
+          "includes": [
+            "Rowling, J. K., Harry Potter and the Order of the Phoenix. Spanish$$QRowling, J. K., Harry Potter and the Order of the Phoenix. Spanish",
+            "Sequel to: Rowling, J. K. Harry Potter and the goblet of fire$$QRowling, J. K. Harry Potter and the goblet of fire",
+            "Sequel: Rowling, J. K. Harry Potter and the Half-Blood Prince$$QRowling, J. K. Harry Potter and the Half-Blood Prince",
+            "Translation of (work): Rowling, J. K. Harry Potter and the Order of the Phoenix$$QRowling, J. K. Harry Potter and the Order of the Phoenix"
+          ],
+          "place": [
+            "Barcelona :"
+          ],
+          "version": [
+            "0"
+          ],
+          "lds02": [
+            "מספר המוסדות באשכול / Number of institutions in cluster: 1"
+          ],
+          "lds03": [
+            "ULIC"
+          ],
+          "lds09": [
+            "132530660"
+          ],
+          "subject": [
+            "Potter, Harry (Fictitious character)$$QPotter, Harry (Fictitious character) -- Juvenile fiction",
+            "Magic Juvenile fiction$$QMagic Juvenile fiction -- Juvenile fiction",
+            "Schools Juvenile fiction$$QSchools Juvenile fiction -- Juvenile fiction",
+            "Wizards Juvenile fiction$$QWizards Juvenile fiction -- Juvenile fiction",
+            "England Juvenile fiction$$QEngland Juvenile fiction -- Juvenile fiction"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "99626333308422"
+          ],
+          "recordid": [
+            "alma99626333308422"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "99626333308422"
+          ],
+          "sourcesystem": [
+            "OTHER"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "9.030779E-6"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "987007267477905171"
+          ],
+          "originatingSystemIDSubject": [
+            "987007349556805171",
+            "987007561856105171"
+          ],
+          "originatingSystemIDContributor": [
+            "987010984365705171",
+            "987007318208805171",
+            "987007333114005171",
+            "987007405118405171"
+          ],
+          "aulast": [
+            "Rowling"
+          ],
+          "aufirst": [
+            "J. K."
+          ],
+          "auinit": [
+            "J"
+          ],
+          "au": [
+            "Rowling, J. K."
+          ],
+          "addau": [
+            "Rovira Ortega, Gemma"
+          ],
+          "seriesau": [
+            "Rowling, J. K"
+          ],
+          "creatorfull": [
+            "$$NRowling, J. K.$$LRowling$$FJ. K.$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$NRovira Ortega, Gemma$$LRovira Ortega$$FGemma$$Rtranslator"
+          ],
+          "date": [
+            "2004 - 2004",
+            "2004"
+          ],
+          "isbn": [
+            "8478887423",
+            "847888744X",
+            "8478888535",
+            "8478888756",
+            "8478888845",
+            "8478889019",
+            "8498386985",
+            "9788478887422",
+            "9788478887446",
+            "9788478888535",
+            "9788478888757",
+            "9788478888849",
+            "9788478889013",
+            "9788498386981"
+          ],
+          "abstract": [
+            "Las tediosas vacaciones de verano en la casa de los tíos de Harry todavía no han acabado cuando Harry presiente que algo extraño está sucediento en academia Hogwarts. Cuando por fin comienza otro curso en el famoso colegio de magia y hechicería, sus temores vuelven realidad.",
+            "As Harry faces his upcoming fifth year at Hogwarts Academy, there are increasing rumors of dark times coming and of Lord Voldemort's return to power, and a secret anti-Voldemort society, The Order of the Phoenix, begins meeting again."
+          ],
+          "cop": [
+            "Barcelona"
+          ],
+          "pub": [
+            "Salamandra"
+          ],
+          "oclcid": [
+            "(ocolc)54458294"
+          ],
+          "edition": [
+            "1a. ed."
+          ],
+          "seriestitle": [
+            "Serie Harry Potter ; 5"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Harry Potter y la orden del Fénix"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Harry Potter y la orden del Fénix /"
+          ],
+          "author": [
+            "Rowling, J. K., author"
+          ],
+          "creationdate": [
+            "2004"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      }
+    }
+  ]
+}

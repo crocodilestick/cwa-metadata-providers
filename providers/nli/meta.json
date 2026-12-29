@@ -1,0 +1,21 @@
+{
+  "name": "National Library of Israel",
+  "description": "National Library of Israel (NLI), founded in Jerusalem in 1892, is the national library of the Jewish people and the State of Israel; records from the Israel Union Catalogue (ULI) supply titles, authors, publishers, descriptions, publication dates, ISBNs, languages, subjects, series, and covers.",
+  "languages": [
+    "he",
+    "en",
+    "ar",
+    "ru",
+    "yi"
+  ],
+  "regions": [
+    "IL"
+  ],
+  "author": "raphaelbahat",
+  "homepage": "https://www.nli.org.il",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_cwa": "5.0.0",
+  "broken": false,
+  "broken_reason": ""
+}
