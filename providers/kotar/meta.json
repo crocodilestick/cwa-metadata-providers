@@ -1,0 +1,17 @@
+{
+  "name": "Kotar",
+  "description": "Kotar (kotar.cet.ac.il), the Hebrew reference library developed by the Center for Educational Technology (CET): titles, authors, publishers, publication years, descriptions, keywords and covers",
+  "languages": [
+    "he"
+  ],
+  "regions": [
+    "IL"
+  ],
+  "author": "raphaelbahat",
+  "homepage": "https://kotar.cet.ac.il",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_cwa": "5.0.0",
+  "broken": false,
+  "broken_reason": ""
+}
