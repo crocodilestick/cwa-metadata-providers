@@ -1,0 +1,43 @@
+{
+  "query": "הארי פוטר",
+  "results": {
+    "product": {
+      "res": 11,
+      "r": [
+        {
+          "pd": {
+            "url": "https://prd.e-vrit.co.il/product/9404/הארי-פוטר-ואבן-החכמים-1",
+            "siteUrl": "https://e-vrit.co.il/product/9404/הארי-פוטר-ואבן-החכמים-1",
+            "title": "הארי פוטר ואבן החכמים (1)",
+            "author": "ג'יי. קיי. רולינג",
+            "img": "Images/Products/NewBO/Products/9404/Image_HarryPotter1_Master.jpg",
+            "entityType": "product",
+            "productId": 9404
+          }
+        },
+        {
+          "pd": {
+            "url": "https://prd.e-vrit.co.il/product/9405/הארי-פוטר-וחדר-הסודות-2",
+            "siteUrl": "https://e-vrit.co.il/product/9405/הארי-פוטר-וחדר-הסודות-2",
+            "title": "הארי פוטר וחדר הסודות (2)",
+            "author": "ג'יי. קיי. רולינג",
+            "img": "Images/Products/NewBO/Products/9405/Image_HP2_Master.jpg",
+            "entityType": "product",
+            "productId": 9405
+          }
+        },
+        {
+          "pd": {
+            "url": "https://prd.e-vrit.co.il/product/9406/הארי-פוטר-והאסיר-מאזקבאן-3",
+            "siteUrl": "https://e-vrit.co.il/product/9406/הארי-פוטר-והאסיר-מאזקבאן-3",
+            "title": "הארי פוטר והאסיר מאזקבאן (3)",
+            "author": "ג'יי. קיי. רולינג",
+            "img": "Images/Products/NewBO/Products/9406/Image_HP3_Master.jpg",
+            "entityType": "product",
+            "productId": 9406
+          }
+        }
+      ]
+    }
+  }
+}
